@@ -1494,7 +1494,7 @@
       // When left empty, submissions save locally in browser storage
       // so you can test the full flow immediately.
       // =========================================================
-      const FORM_ENDPOINT_URL = 'https://script.google.com/macros/s/AKfycbwf1YkpCq1N-9ic3KKA7RQjSBVB0teeNM1QjjV-bKvR9eZFTz-vb8JYrwE75u50DfOc/exec';
+      const FORM_ENDPOINT_URL = 'https://script.google.com/macros/s/AKfycbz8MwWhXNoLTPpXhoVgdQ0sJKvW3gkZdon9PwbhJrfaLnR76Y_wCsNX7qDDufk8PK6d/exec';
 
       const serverErrorEl = document.getElementById('formServerError');
       serverErrorEl.classList.add('hidden');
@@ -1528,6 +1528,19 @@
 
             if (!response.ok) {
               throw new Error('Server returned status ' + response.status);
+            }
+
+            let result = null;
+            try {
+              result = await response.json();
+            } catch (_) {}
+
+            if (result && result.ok === false) {
+              setLoading(false);
+              serverErrorEl.textContent = result.error || 'Your submission could not be verified. Please check your Scratch username and bio.';
+              serverErrorEl.classList.remove('hidden');
+              serverErrorEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+              return;
             }
           } else {
             // Local persistence fallback for testing before connecting a live endpoint
