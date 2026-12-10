@@ -1,4 +1,1535 @@
 {
+  "sources_count": 4,
+  "total_entries": 300,
+  "sources": [
+    {
+      "source": "👽Alien TxtBase",
+      "entries_count": 227,
+      "entries": [
+        {
+          "Password": "valtron2013",
+          "Nick": "Furryk",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "mihomeha",
+          "Nick": "JoseManuelArnau",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Tepiske0315",
+          "Nick": "Beni-Sprite0345",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "zubzube999!",
+          "Nick": "UNKNOWN",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODUyNjY5ODM/5vs-52c93ea594fa98324548/"
+        },
+        {
+          "Password": "123qwe456rtY",
+          "Nick": "Michaelcool123",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "lolika123",
+          "Nick": "chrisvenom23",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "shahd24",
+          "Nick": "shahdelsayed24",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "b@d71b@dger",
+          "Nick": "quinn787",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "krzys2009!",
+          "Nick": "monki_kris",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "unitmon",
+          "Nick": "TUXVARO",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTAwMjMyMjU/5y3-97907d31a11653c0ae9c/"
+        },
+        {
+          "Password": "bart5678",
+          "Nick": "Bartek5533",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "Mati0204!?q",
+          "Nick": "mati02040",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "dilan0723",
+          "Nick": "dilan0723",
+          "Link": "scratch.mit.edu/accounts/password_reset/NzQyMjkzODM/5zt-6330154797b14a142b5d/"
+        },
+        {
+          "Password": "aE216700#",
+          "Nick": "albertjmm",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTA2MDE5Nzk/5yx-975549a28a9dc047c973/"
+        },
+        {
+          "Password": "Rostik10",
+          "Nick": "errostik",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTA4OTMzNTU/5yh-46946a1a082f248d4f08/"
+        },
+        {
+          "Password": "A34d92i",
+          "Nick": "swOrdaRt",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "170808",
+          "Nick": "lucasbritto",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "25235353",
+          "Nick": "amonpop20",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "Amma@1809",
+          "Nick": "Yasaswini1809",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODQyNDg5MTk/5vn-1897dc3a02921f2b13c7/"
+        },
+        {
+          "Password": "haslodokonta.pl2",
+          "Nick": "UNKNOWN",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTQxMjUzNDg/61g-f242826b4b325b9218c0/"
+        },
+        {
+          "Password": "CubitoDC",
+          "Nick": "CubitoDC",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "allanb1234",
+          "Nick": "abkytkanal",
+          "Link": "scratch.mit.edu/accounts/password_reset/NzUxODg4ODU/5q5-ede7271bce39ae9dbde7"
+        },
+        {
+          "Password": "tntminecart34",
+          "Nick": "H-POD04",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Ir0ningb0arD",
+          "Nick": "root",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Superyoky3",
+          "Nick": "Hugormh",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Zeuszeus12",
+          "Nick": "Zeus9875",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTUyMzQ2ODc/642-e7a96c379db5735e2e3c/"
+        },
+        {
+          "Password": "002008",
+          "Nick": "josemoc",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "Cyclone123!",
+          "Nick": "alex_23367",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "hihihi223",
+          "Nick": "shahar723",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "rfyuhnrn",
+          "Nick": "0c06_nok",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "?",
+          "Nick": "moham2797",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "deathoweN1",
+          "Nick": "Gibby-o16",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "CuddleteamPower",
+          "Nick": "5zk6bggameng",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "yogotti07",
+          "Nick": "Beastxmaster",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Gouroun1",
+          "Nick": "UNKNOWN",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODY1MzUxMjI/618-9fc91f8529d695f4deb0/"
+        },
+        {
+          "Password": "amnesiagirl11",
+          "Nick": "MikoYama",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "tim2010",
+          "Nick": "Timpro2871",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "23113116",
+          "Nick": "ygt118",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "kaike012",
+          "Nick": "CFD_KZIIN",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Gavin322!",
+          "Nick": "JakeSter1230",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Ilovemelody12",
+          "Nick": "peper2st",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "rafaelsousa12345",
+          "Nick": "MasterFINN",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "123321nb",
+          "Nick": "Santino7009",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "aridia88",
+          "Nick": "kapuchi_",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "Ahsan2214",
+          "Nick": "Ahsansiraj",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "KianaM",
+          "Nick": "loliypop",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "2A_luciaroher",
+          "Nick": "andiricum2",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "Anphuc1925",
+          "Nick": "huyandinh",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTIyMzk0Nzc/606-c281f8633df2dc66dea2/"
+        },
+        {
+          "Password": "Summit97",
+          "Nick": "kebabsvarvaren",
+          "Link": "scratch.mit.edu/accounts/password_reset/NzUxODg4ODU/5q5-ede7271bce39ae9dbde7"
+        },
+        {
+          "Password": "Br25153111",
+          "Nick": "bobbyandtimmy",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "twinkie020468",
+          "Nick": "1115.205.11002.1466.911",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "murzyn69",
+          "Nick": "UNKNOWN",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTQwMjA3NjQ/663-2e980e8d07597781059a/"
+        },
+        {
+          "Password": "31/01/07",
+          "Nick": "_Kaito_34",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "Personal8",
+          "Nick": "Belgicaortiz",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "12nanacurry",
+          "Nick": "Cynb4stwastaken",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "poupion78",
+          "Nick": "Poupion78",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Email": "nafirahat.1906111@std.hstu.ac.bd",
+          "Password": "#Educatron12",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODA3ODY0OTI/5u3-0c877d5ad9ce329b53d7/"
+        },
+        {
+          "Password": "September152004",
+          "Nick": "Mistery_Pheo",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Albinuta11",
+          "Nick": "zynnx",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "SANTYJR24C",
+          "Nick": "SANTYJR24",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "14022009",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTA4Mjc0MjU/68h-84233a030f0cf62122ba/"
+        },
+        {
+          "Password": "Babilonia91",
+          "Nick": "X_Garnek_X",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODQ2OTA8Mzg/8xx-11feb177ef29a338d138/"
+        },
+        {
+          "Password": "jalawashere2005",
+          "Nick": "J4L1",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "amorte100",
+          "Nick": "amorte100",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "boxor2010",
+          "Nick": "flomko34",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODEyNjU0ODQ/5wx-b65cf71db9fea1496e74"
+        },
+        {
+          "Password": "polkim93487",
+          "Nick": "Popopkinza",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODM0MTU4Mzk/5vz-e41cce5f79a587a0007e/"
+        },
+        {
+          "Password": "raphael",
+          "Nick": "plasmablast101",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "zxc123",
+          "Nick": "JRrm18",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "NM2814md.,",
+          "Nick": "sholshy",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODU5NzI0Ng/5f1-7a984f8bf4b418a966de/"
+        },
+        {
+          "Password": "WXh1987",
+          "Nick": "rekkles6",
+          "Link": "scratch.mit.edu/accounts/password_reset/NzQyMjUyNzQ/5ua-0150bf3b7f98d8be6e9e/"
+        },
+        {
+          "Password": "Beager123",
+          "Nick": "sosanies",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "cerealman123321",
+          "Nick": "cereal-jpg",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "AaAa1234567899",
+          "Nick": "tetowa",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "9773539340",
+          "Nick": "shr2oud",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "sambhav_2468",
+          "Nick": "shambhav4648",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Sacha15!",
+          "Nick": "sachimix",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "20021001G",
+          "Nick": "Geper99",
+          "Link": "scratch.mit.edu/accounts/password_reset/NzQyODE0NTg/5qx-654308fa97fe0cf892f2/"
+        },
+        {
+          "Password": "sofiavides12",
+          "Nick": "sofiavq",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "bobthebuilder",
+          "Nick": "xmanacd",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "8Ecrin0856",
+          "Nick": "61ecrin33",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "1sb920",
+          "Nick": "Stepin-is-goat",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "024750801",
+          "Nick": "jA5481B",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "236787",
+          "Nick": "moayyad2192",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "hiten2008",
+          "Nick": "KONOHA_YELLOW_FLASH",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "jakub639",
+          "Nick": "kubko999",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "caraglio2002",
+          "Nick": "gabbo25",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "1murcielagos",
+          "Nick": "ilum30",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "277353",
+          "Nick": "A_n0rmal_pers0n",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "Matesuki7",
+          "Nick": "matesuki",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODAyNjk0MDQ/5vf-6c7a03d8d8e546660c77"
+        },
+        {
+          "Password": "P3l3q2j6#",
+          "Nick": "UNKNOWN",
+          "Link": "scratch.mit.edu/accounts/password_reset/NzUzNzkzMDk/5tw-23563257ff2dc7bda7e7/"
+        },
+        {
+          "Password": "Andrawes2010",
+          "Nick": "Andrawesb",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "eab04021700",
+          "Nick": "SonicEric4516",
+          "Link": "scratch.mit.edu/accounts/password_reset/NzMwNjU0MTY/4p2-44c034554a7da53543cf"
+        },
+        {
+          "Password": "1217Danny2005",
+          "Nick": "htdannyng",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Email": "alessandra_carletti@hotmail.com",
+          "Password": "NientePopcorn!!!",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "tomjam",
+          "Nick": "tomjam90",
+          "Link": "scratch.mit.edu/accounts/password_reset/otg0ndgyotk/62q-599ed427a501c904bd45/"
+        },
+        {
+          "Password": "123456",
+          "Nick": "akudzweatag",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "586363Gabi",
+          "Nick": "Gabriel_Casagrande",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "8Ecrin0856",
+          "Nick": "61ecrin33",
+          "Link": "scratch.mit.edu/accounts/password_reset/NzUwOTE4MDQ/6ip-de33365db58318f5c93e/"
+        },
+        {
+          "Password": "camy3123!",
+          "Nick": "RASOIOBLU",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Email": "valentino2121ff@gmail.com",
+          "Password": "valentino2121",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODA5NjE1MTI/5uf-a8c7244e52a9be71f1c0/"
+        },
+        {
+          "Password": "czika20090704!",
+          "Nick": "pelerynkalisa",
+          "Link": "scratch.mit.edu/accounts/password_reset/NzMwMDQwNDc/5q0-c1cb887ac5859f4fdbde/"
+        },
+        {
+          "Password": "Pikminfan13",
+          "Nick": "Darthvato13",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Leandro0000",
+          "Nick": "Aleandro0",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Krasnal25.12",
+          "Nick": "UNKNOWN",
+          "Link": "scratch.mit.edu/accounts/password_reset/NzQ1MTA0NjM/5py-66ab963d5af73d30750a/"
+        },
+        {
+          "Password": "moiraa1979",
+          "Nick": "UNKNOWN",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODAwNzg4OTQ/5y5-cac0419cadd7ca69ed37/"
+        },
+        {
+          "Password": "polska1",
+          "Nick": "filipnarloch",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "locopiri",
+          "Nick": "piriloco",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "\"\"\"FINALLEOГ©\"\"\"\"Г '\"\"\"",
+          "Nick": "noctis",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "Fabian1212",
+          "Nick": "fabianek123123",
+          "Link": "scratch.mit.edu/accounts/password_reset/NzQwNTIxOTY/5pc-2c662a97219d738693dc"
+        },
+        {
+          "Password": "123345678",
+          "Nick": "ITZLUCK0P",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "123456789m",
+          "Nick": "Tempt20",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "Darius752",
+          "Nick": "Darius7520",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "wre41236",
+          "Nick": "H4nter_YT",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "af.f20u@p_6wa2",
+          "Telephone": "84908358008",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Mart1n3z",
+          "Nick": "cristian2351",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "bassbass@123",
+          "Nick": "ashflasklol3",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODc0OTY5NTE/6fk-10d47a9fcf4689411a2e/"
+        },
+        {
+          "Password": "didarkie112pcordp",
+          "Nick": "MISSING-USER",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODgwNDExNDg/6xr-c25febdaf266e61591f7/"
+        },
+        {
+          "Password": "lovelybird321",
+          "Nick": "Thunderbolt7649",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Lucciano2003sileo",
+          "Nick": "darkroos888",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTg4MzkwOA/5f5-567a343c78c9771ba03a/"
+        },
+        {
+          "Password": "2ooiiuui",
+          "Nick": "cocomei1999",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "$AmUeL0!06",
+          "Nick": "samuel-893",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "8dna93nd",
+          "Nick": "Mayorga_2716",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "Alper2022*",
+          "Nick": "programciabi",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTY3MjQxODY/630-fa870f7d87abe3c837fd/"
+        },
+        {
+          "Password": "5698",
+          "Nick": "mrduttonisgoing",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "rody1285",
+          "Nick": "rodymiester",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "@$_DOMINK!",
+          "Nick": "LUISpu",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "diamon",
+          "Nick": "jackson55478",
+          "Link": "scratch.mit.edu/accounts/password_reset/NzUzNjk5ODY/5q7-616fd21b3771337cf5ca/"
+        },
+        {
+          "Password": "Navbir08!",
+          "Nick": "Tanraj",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "12122016",
+          "Nick": "Unaisuhuyy",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "soyelmejor8",
+          "Nick": "expapason_bunny",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODQwMDQzNzY/8y0-88cd8aff808e898f9898/"
+        },
+        {
+          "Password": "Lukas050308",
+          "Nick": "Lukaserdigg123",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "28Santiago28.",
+          "Nick": "the_bruno246",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTkwNjE2NTc/63k-cc1d9ffd0db2ddd7fca9/"
+        },
+        {
+          "Email": "jmelgarejov@gmail.com",
+          "Password": "Salchicha12",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODQwMDQzNzY/5y0-71cd6aff207e293f9794/"
+        },
+        {
+          "Password": "alishabean23",
+          "Nick": "dragoncoder11",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "Rebelde210",
+          "Nick": "Gabriel0cv",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "13241568550",
+          "Nick": "csglobal",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "Awskhalid20",
+          "Nick": "aws_alrumaih",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "felipe16",
+          "Nick": "ReiDasbatatas",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "19800219",
+          "Nick": "pablomontero0219",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Email": "viVienboneSs@mailinator.com",
+          "Password": "WkP32155U",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Raulbrigido1975",
+          "Nick": "xgealpox_",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Nick": "jinganaupa",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "1937_Sacame",
+          "Nick": "0097camEra",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Telephone": "41738816",
+          "Nick": "abigailco",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "skittleman57",
+          "Nick": "DarnSkittleKid",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODA1NDIwNjg/673-2ebc234d4a18324e8420/"
+        },
+        {
+          "Password": "arnauenrique13",
+          "Nick": "arnus",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "Kickassdud5",
+          "Nick": "syndhd3",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Amadneyaz2006",
+          "Nick": "AmadN",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Led@1978",
+          "Nick": "bahitrad0",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "05092011",
+          "Nick": "AninhaLavigne",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "minh1204",
+          "Nick": "AngelThienAn",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "mangolearner",
+          "Nick": "GregorioDiaz1",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTEzMjE4NTk/5z0-999877958572f6692088"
+        },
+        {
+          "Password": "capetown20",
+          "Nick": "vegadavid9",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODEzMTA2ODg/5um-5b123233d5a475ff9ff2/"
+        },
+        {
+          "Password": "#Educatron12",
+          "Nick": "nafirahat.1906111.ac.bd",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODA3ODY0OTI/5u3-0c877d5ad9ce329b53d7/"
+        },
+        {
+          "Password": "76tholao",
+          "Nick": "ngh3103",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "klaudia",
+          "Nick": "kostjatiber",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Ons@scratch",
+          "Nick": "OnsDhahbi",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "polak123",
+          "Nick": "idwkm",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Vnc0500598666",
+          "Nick": "GloriousGamesStudio",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "0889568213",
+          "Nick": "thuphuongpt",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "bo4Forever",
+          "Nick": "Baymaxs_code",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "desi...012",
+          "Nick": "Lunar_Luna21",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODUzMTQzMDU/4vo-0110e44daeeceee233b7"
+        },
+        {
+          "Password": "Kolopolok#1",
+          "Nick": "Molkomor11cz",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "25759",
+          "Nick": "sakda150131",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "Superyoky2",
+          "Nick": "Hugormh",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Bofi494216",
+          "Nick": "Johnbayonagonzales",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "Noete075",
+          "Nick": "um89841brell",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Ajedrez2012#",
+          "Nick": "ai.cajamarca.ec",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTkyOTg4MTU/63w-2ac1719d08093a7faa58/"
+        },
+        {
+          "Password": "acade25",
+          "Nick": "augu25",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTMxMzQ4ODk/639-316916c3c7003ab56d74"
+        },
+        {
+          "Password": "lol241876",
+          "Nick": "lars2418",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Telephone": "28142814",
+          "Nick": "francisco_urizar",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "1234eray1234",
+          "Nick": "opr1_001012_198905072018011002",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "Promasternumber0",
+          "Nick": "jonathan-1006",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "�شقث4632",
+          "Nick": "UNKNOWN",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODA2OTkxNDI/5ug-ed63671bc598658c10fb/"
+        },
+        {
+          "Password": "aalla$-$",
+          "Nick": "giu92233lia",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "19193113f",
+          "Nick": "xXstarkieXx",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "xiaoalatus",
+          "Nick": "shanaenae7",
+          "Link": "scratch.mit.edu/accounts/password_reset/odm2mtaymjm/5vs-c577290b77d8c683fb42/"
+        },
+        {
+          "Password": "Carirafa",
+          "Nick": "rarara19",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "12345678",
+          "Nick": "14_FER_MENDEZ_B",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "ohnolapolicia",
+          "Nick": "negrovoladorxd",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTkzNjE0Mjg/66y-d7bf978d146b72915b99/"
+        },
+        {
+          "Password": "Asdf10201020",
+          "Nick": "julia2o",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "Tronco9008",
+          "Nick": "MISSING-USER",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTcyODA3OTI/631-9e7bc4fc409af45c709c/"
+        },
+        {
+          "Password": "1986Cs",
+          "Nick": "g2ktsek",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "dp281203",
+          "Nick": "dp218",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "12345678910",
+          "Nick": "swes110",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODM1MDUzNTU/5vz-caa290858a86331b404c"
+        },
+        {
+          "Password": "81shamrock!",
+          "Nick": "tosadtobeplaying",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "kls120508",
+          "Nick": "football999999999",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Emma021009",
+          "Nick": "Emmy021009",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Email": "annahulesova@daum.net",
+          "Password": "90Osao2638",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Arga_2011",
+          "Nick": "ARGATampan",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "susbr1236",
+          "Nick": "UNKNOWN",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODUyNDYzNzc/5wx-4ed74ea0ecc48807076c/"
+        },
+        {
+          "Password": "Jbmzok44",
+          "Nick": "KozgbWoeczerek66",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODY2NTc1Njc/5xz-0dd2ea1c1d5bcdfcf48a/"
+        },
+        {
+          "Password": "Oc911979",
+          "Nick": "omercosgun",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "18036002",
+          "Nick": "UNKNOWN",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTA5NjUwMDA/68p-d7f2c514dfe553b4127c/"
+        },
+        {
+          "Email": "andrei.puscas1602010@gmail.com",
+          "Password": "hEmvDKT8.ri_DDq",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "af.f20u@p_6wa2",
+          "Telephone": "84908358008",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "OS0880man",
+          "Nick": "O_Rodrigo",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "rubentomu",
+          "Nick": "Ruben_6A",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "253010gui",
+          "Nick": "abacate_emulador",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "Aboba123321",
+          "Nick": "killep2011",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Email": "johansf2004@gmail.com",
+          "Password": "Milloscampeon2020",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "kom12356709",
+          "Nick": "Riuswrawska2ka",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Rayan300",
+          "Nick": "rayanalem",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODYwNjA5OTk/5w1-00be7f7d0fd401ba2bd7/"
+        },
+        {
+          "Password": "Mateusz2009.",
+          "Nick": "mzcik3",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "peepeepoopoo",
+          "Nick": "ahojk12",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "aA@189169",
+          "Nick": "TheBeazt9000",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "123345678",
+          "Nick": "itzluck0p",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "jam2411jes",
+          "Nick": "UNKNOWN",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTIxOTY1NDI/684-9515a2e74cd733305809/"
+        },
+        {
+          "Password": "150721",
+          "Nick": "UNKNOWN",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTExOTkyMDY/5zb-00604f8d0e51a4bd1a59"
+        },
+        {
+          "Password": "2005r2a0u0l5",
+          "Nick": "raul20051",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "0123456780",
+          "Nick": "ianmendozambrano0",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Alper2022*",
+          "Nick": "programciabi",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTY3MjQxODY/630-fa870f7d87abe3c837fd"
+        },
+        {
+          "Password": "?XBtMF7Y$26i2!n",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTQyNDE4MDY/617-111cfb91ad8fb15e3128/"
+        },
+        {
+          "Password": "2010gabriel",
+          "Nick": "Gabizin1010",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "osuna1012",
+          "Nick": "badibadabi2",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTMxMDQyOTY/5zk-7a8081bed3806f131b81/"
+        },
+        {
+          "Password": "Calabaza2005",
+          "Nick": "bix-rt",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Kickassdud3",
+          "Nick": "SyndHD1",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "20041024",
+          "Nick": "27509241201289",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "ADHDKID2013",
+          "Nick": "gabe_playz32",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODkyODM1NzE/6c4-207c2492f4f6bb95d7ef/"
+        },
+        {
+          "Telephone": "159456789",
+          "Nick": "wikkoko",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "ATAY1234",
+          "Nick": "Atayu98",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "agne4agne4",
+          "Nick": "dzemy",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "1054992370",
+          "Nick": "vcastanoo",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "27242206997",
+          "Telephone": "27242206997",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "Ana00010864",
+          "Nick": "kiru_man",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "1029384756",
+          "Nick": "VuQuangBinh",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Telephone": "12345678",
+          "Nick": "jean201012",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTU4NDg0NDI/61f-7e1b44ead8d631cbc6e9"
+        }
+      ],
+      "description": "In early 2025, a massive collection of logs was published in the Alien TxtBase Telegram channel. The data was collected using stealers, malware that steals login credentials and passwords saved in browsers. The collection contained 23 billion rows, but it included many duplicates and showed signs of generated data. After duplicates and records from naz.api and other similar breaches were removed, 2.8 billion unique records remained. They contain email addresses, phone numbers, usernames, IP addresses, plaintext passwords, and the names of websites or installed applications where they were used."
+    },
+    {
+      "source": "🧩Israeli Devices Leak",
+      "entries_count": 2,
+      "entries": [
+        {
+          "Password": "Ba171208",
+          "Date": "2023-02-25",
+          "login": "ab6878",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODI3NDQ5NjU/5v1-ae80a4af1ee4ea2cd43c/"
+        },
+        {
+          "Password": "Bar0558894357",
+          "Date": "2021-05-18",
+          "login": "barrp",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        }
+      ],
+      "description": "A collection of 3.34 million rows of unknown origin is circulating under the name Israeli Devices Leak. It contains web addresses, login names, passwords, and dates covering 2021 through early 2025. The highest concentration of records falls in August 2024, and the dataset has no single source service."
+    },
+    {
+      "source": "🔗LinkPass collection",
+      "entries_count": 29,
+      "entries": [
+        {
+          "Password": "danthewman",
+          "Nick": "the_one_____",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTI4ODQwMzk/602-8c3318909e26ac993c9e"
+        },
+        {
+          "Password": "180212Fi",
+          "Nick": "filipe1978",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "291015Rafaelruge",
+          "Nick": "Rafaelkrugek",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Karoljorda1",
+          "Nick": "fomek2",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "monpatata1",
+          "Nick": "xavi_18",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "JirkaK124",
+          "Nick": "krampiik",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "thai3030",
+          "Nick": "UNKNOWN",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODQ0OTIwMDc/5wq-a199a64785ebf80b522b"
+        },
+        {
+          "Password": "starkes14",
+          "Nick": "createrman123",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "JAchHeDroquihy9",
+          "Nick": "coolpeople455",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "September152004",
+          "Nick": "mistery_pheo",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "FUTmJa3x",
+          "Nick": "xandoodles",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "SzkoР•вЂљa12",
+          "Nick": "juliksiax",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Hassanibs123",
+          "Nick": "hayoa003",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "mikedog1",
+          "Nick": "mrharvey",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "pedronobre2006",
+          "Nick": "Pedro_e_Miguel",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "12891289qwerty",
+          "Nick": "stormtitan10",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "eab15132800",
+          "Nick": "SonicEric5627",
+          "Link": "scratch.mit.edu/accounts/password_reset/NzMwNjU0MTY/5p3-55c145665a8da64654cf"
+        },
+        {
+          "Password": "pipigego612",
+          "Nick": "pioter_7",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Omg123",
+          "Nick": "Marcghd57r",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTg5NTM4NDY/63c-d68d71b52fbc9650ca7d"
+        },
+        {
+          "Password": "capetown20",
+          "Nick": "vegadavid9",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODEzMTA2ODg/5um-5b123233d5a475ff9ff2"
+        },
+        {
+          "Password": "12345678",
+          "Nick": "gideonx",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "pacorosie",
+          "Nick": "liiilli",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "minecraft",
+          "Nick": "mikolajjaroch",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "roblox45",
+          "Nick": "potatoman35",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "hibiki0127",
+          "Nick": "ebangelion",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Kickassdud3",
+          "Nick": "syndhd1",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "kupekiwkie",
+          "Nick": "kupe2kww",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "JackShao",
+          "Nick": "ucode",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Myusernameismypass1",
+          "Nick": "myusernameismypass",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        }
+      ],
+      "description": "In 2022, a combo list containing login credentials for various websites appeared online. It was obtained using malware that steals saved browser login data. The breach contained approximately 150 million records. It listed usernames, email addresses, and phone numbers used as login identifiers, plaintext passwords, and the websites for which they were intended."
+    },
+    {
+      "source": "💾Naz.api",
+      "entries_count": 42,
+      "entries": [
+        {
+          "Password": "jjagymagp2020",
+          "Nick": "ElPanaderoJuan",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "26062007",
+          "Nick": "szymong_g",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "0364311",
+          "Nick": "ahmetemirsensoy",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "JadJadadi123",
+          "Nick": "jadjadadi",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODg3MDcyMDM/60y-53410845f9625ff913ed"
+        },
+        {
+          "Email": "mehriddin1502@gmail.com",
+          "Password": "mexa1502",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTM2MDQzNjM/63q-83c9f1f01b4e7f3294a9/"
+        },
+        {
+          "Email": "aaronhercules22@gmail.com",
+          "Password": "Perroarbol",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Email": "dereksebastian550@gmail.com",
+          "Password": "ZZ2tSLxpZb2006",
+          "Link": "scratch.mit.edu/accounts/password_reset/NzUzNjk5ODY/5q7-616fd21b3771337cf5ca/"
+        },
+        {
+          "Password": "UTEC20201",
+          "Nick": "Liz_Hs",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "alfredonator4ever",
+          "Nick": "alexisman7",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "aylenminv",
+          "Nick": "UNKNOWN",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODI2MjA4MjE/5v0-ceb69b09172b03329a4d/"
+        },
+        {
+          "Password": "abc",
+          "Nick": "ipere",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "ngt4s6d0x2c",
+          "Nick": "egor1230",
+          "Link": "scratch.mit.edu/accounts/password_reset/nzu5otq0ntu/5sr-a4ea8fcd0ebac188085f"
+        },
+        {
+          "Password": "mohammedamar",
+          "Nick": "mohamed1090",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "Aqwx4567.",
+          "Nick": "liloudu94",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "Deboraale2",
+          "Nick": "Tpl150",
+          "Link": "scratch.mit.edu/accounts/password_reset/NzY4NjM3Njk/5ve-30764fd92410404f3f42/"
+        },
+        {
+          "Password": "ilovelofi1234",
+          "Nick": "morpheus_99",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODE1MDM3NTc/5u4-873be80e22cede256ed8/"
+        },
+        {
+          "Password": "1234567890",
+          "Nick": "ianmendozambrano1",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "123456",
+          "Nick": "BeautifulButterfly28",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Email": "arsalaanuddin82@gmail.com",
+          "Password": "SMG8yETw2PSC8Cb",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "tyu7hurdjt7kyrfj",
+          "Nick": "Z_00",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTY2ODIyODI/61r-f8ef3846ac1ec38e23dc/"
+        },
+        {
+          "Password": "CRISPINespinoza1",
+          "Nick": "CRIS_UPEA_2021",
+          "Link": "scratch.mit.edu/accounts/password_reset/NzMzODU4OTc/5q5-473b7bc14262be2105cb/"
+        },
+        {
+          "Password": "Sadraman10",
+          "Nick": "Sadra_123",
+          "Link": "scratch.mit.edu/accounts/password_reset/NzQ5MDc2NTM/5qc-873f1b7e79d20b3b7948/"
+        },
+        {
+          "Email": "BASIM293301@mydischool.com",
+          "Password": "Tro52913",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTk3NDA2Njk/647-d90d900351a19c8be2fa/"
+        },
+        {
+          "Password": "alanusiek1212",
+          "Nick": "alanek055",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "1522",
+          "Nick": "12926427-6",
+          "Link": "scratch.mit.edu/accounts/password_reset/NzU5OTQ2ODQ/5q5-9a3cb29a816eb2430322/"
+        },
+        {
+          "Email": "ai.cajamarca@itq.edu.ec",
+          "Password": "Ajedrez2012#",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTkyOTg4MTU/63w-2ac1719d08093a7faa58/"
+        },
+        {
+          "Password": "Aryan2008!",
+          "Nick": "aryan_08",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "NADIA2jaTy",
+          "Nick": "unknown",
+          "Link": "scratch.mit.edu/accounts/password_reset/ODIyOTI0MjU/5ut-cdbc4f9d1e6d2707b4a8"
+        },
+        {
+          "Password": "23944555Z",
+          "Nick": "Opal",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "102030",
+          "Nick": "Dudabatistela",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "Kax8BCzFXRPX8P",
+          "Nick": "+55(49) 99956 - 4633",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTU4MzI1NjM/60r-4538deff2d589289b504/"
+        },
+        {
+          "Password": "09666279003",
+          "Nick": "karson_jack",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "aaaqwesd",
+          "Nick": "11055083",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "pedro3010@",
+          "Nick": "Pedromarley_7",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTIyMjU4MDQ/60q-d650142b2e0db22c8989/"
+        },
+        {
+          "Password": "baonam15092009@gmail.com",
+          "Nick": "baonam15092009",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "191102290",
+          "Nick": "daddiesareawesome",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Password": "Adamekda1",
+          "Nick": "Siuranium",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        },
+        {
+          "Email": "1happyslinder@gmail.com",
+          "Password": "sabo9310",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "102030",
+          "Nick": "Dudabatistela",
+          "Link": "scratch.mit.edu/accounts/password_reset_done"
+        },
+        {
+          "Password": "chamoy",
+          "Nick": "luzaaaowo",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTc0MTExNDI/61p-3bf5014eaf353cb2cc4f/"
+        },
+        {
+          "Password": "12345678a",
+          "Nick": "epicgamer114514",
+          "Link": "scratch.mit.edu/accounts/password_reset/OTIxOTIwNTY/5yz-a066a06e6c8a1f2449fb/"
+        },
+        {
+          "Password": "421Kingdom",
+          "Nick": "Roland_DeMoss",
+          "Link": "scratch.mit.edu/accounts/password_reset_done/"
+        }
+      ],
+      "description": "This database was created by extracting data from stealer logs. It contains saved login names and passwords from users' browsers. It contains 270 million unique records."
+    }
+{
   "success": true,
   "results": [
     {
